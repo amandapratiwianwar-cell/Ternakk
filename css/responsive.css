@@ -1,0 +1,182 @@
+/* ============================================================
+   TERNAK PINTAR — Responsive Stylesheet
+   Mobile-first breakpoints for landing + dashboard
+   ============================================================ */
+
+/* ---------- Large desktop adjustments ---------- */
+@media (max-width: 1200px) {
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .benefits-grid { grid-template-columns: repeat(3, 1fr); }
+  .articles-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+  .footer-contact { grid-column: span 3; }
+}
+
+/* ---------- Tablet landscape (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  :root { --space-9: 72px; }
+
+  /* Dashboard grid relaxes */
+  .bento { grid-template-columns: repeat(2, 1fr); }
+  .bento.span-3 { grid-column: span 2; }
+  .bento.span-4 { grid-column: span 2; }
+  .two-col { grid-template-columns: 1fr; }
+  .two-col.even { grid-template-columns: 1fr 1fr; }
+  .form-grid { grid-template-columns: 1fr 1fr; }
+  .settings-grid { grid-template-columns: 1fr; }
+
+  /* Sidebar collapses to off-canvas */
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 280px;
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+  .sidebar.open { transform: translateX(0); }
+  .sidebar-close { display: flex; }
+  .topbar .menu-btn { display: flex; }
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(38, 51, 44, 0.4);
+    backdrop-filter: blur(2px);
+    z-index: 39;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--t-med);
+  }
+  .sidebar-backdrop.show { opacity: 1; pointer-events: auto; }
+}
+
+/* ---------- Tablet portrait (<= 900px) ---------- */
+@media (max-width: 900px) {
+  /* Landing */
+  .hero-grid { grid-template-columns: 1fr; gap: var(--space-6); }
+  .hero-visual { order: -1; max-width: 520px; margin-inline: auto; }
+  .about-grid { grid-template-columns: 1fr; gap: var(--space-5); }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .articles-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-contact { grid-column: span 2; }
+  .footer-brand { grid-column: span 2; }
+
+  /* Login */
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-aside { display: none; }
+  .auth-card .brand-mobile { display: flex; }
+
+  /* Dashboard */
+  .content { padding: var(--space-5); }
+  .topbar-search { display: none; }
+  .topbar-titles h1 { font-size: 1.05rem; }
+}
+
+/* ---------- Mobile (<= 640px) ---------- */
+@media (max-width: 640px) {
+  :root {
+    --space-9: 56px;
+    --header-height: 64px;
+  }
+
+  .container { padding-inline: var(--space-4); }
+  .section { padding-block: var(--space-8); }
+
+  /* Header */
+  .header-inner { gap: var(--space-3); }
+  .main-nav {
+    position: fixed;
+    top: 0; right: 0;
+    width: min(280px, 80vw);
+    height: 100vh;
+    background: var(--color-surface);
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--space-6) var(--space-4);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(100%);
+    transition: transform var(--t-med);
+    z-index: 60;
+    gap: var(--space-2);
+  }
+  .main-nav.open { transform: translateX(0); }
+  .main-nav .nav-link { padding: 12px var(--space-4); font-size: 1rem; }
+  .menu-toggle { display: flex; }
+  .header-cta .btn-outline { display: none; }
+
+  /* Hero */
+  .hero { padding-block: var(--space-6) var(--space-8); }
+  .hero h1 { font-size: 2.1rem; }
+  .hero-sub { font-size: 1rem; }
+  .hero-cta { flex-direction: column; align-items: stretch; }
+  .hero-cta .btn { width: 100%; }
+  .hero-meta { flex-wrap: wrap; gap: var(--space-4); }
+  .hero-meta .item .num { font-size: 1.4rem; }
+  .hero-chip { display: none; }
+  .mock-row { grid-template-columns: repeat(2, 1fr); }
+
+  /* Features */
+  .features-grid { grid-template-columns: 1fr; }
+  .benefits-grid { grid-template-columns: 1fr 1fr; }
+  .articles-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-contact, .footer-brand { grid-column: span 1; }
+
+  /* CTA band */
+  .cta-band { padding: var(--space-6) var(--space-4); }
+  .cta-band .hero-cta .btn { width: 100%; }
+
+  /* Dashboard */
+  .content { padding: var(--space-4); }
+  .bento { grid-template-columns: 1fr; }
+  .bento.span-2, .bento.span-3, .bento.span-4 { grid-column: span 1; }
+  .two-col, .two-col.even { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .full { grid-column: span 1; }
+  .page-head { flex-direction: column; align-items: stretch; }
+  .page-head-actions { flex-direction: column; }
+  .page-head-actions .btn { width: 100%; }
+  .stat-card .stat-value { font-size: 1.55rem; }
+  .table-toolbar { flex-direction: column; align-items: stretch; }
+  .table-toolbar .search { width: 100%; }
+  .modal { max-width: calc(100vw - 32px); max-height: calc(100vh - 32px); }
+  .form-actions { flex-direction: column-reverse; }
+  .form-actions .btn { width: 100%; }
+  .sidebar { width: 88vw; }
+  .topbar { padding: var(--space-2) var(--space-4); }
+  .topbar-actions .icon-btn:not(:last-child) { display: none; }
+}
+
+/* ---------- Small mobile (<= 420px) ---------- */
+@media (max-width: 420px) {
+  .hero h1 { font-size: 1.85rem; }
+  .section-title { font-size: 1.5rem; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .trust-items { gap: var(--space-3); justify-content: center; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .spinner { animation: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  .site-header, .site-footer, .menu-toggle, .hero-chip, .cta-band { display: none !important; }
+  body { background: #fff; }
+  .hero::before, .hero::after { display: none; }
+}

@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ternak Pintar — platform digital manajemen peternakan. Catat harian, timbang ABW, hitung FCR dan IP, serta pantau hasil panen ayam broiler dalam satu tempat." />
+  <meta name="theme-color" content="#315C43" />
+  <title>Ternak Pintar — Kelola Peternakan Lebih Mudah, Pantau Ternak Lebih Cerdas</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="landing.html" class="brand" aria-label="Ternak Pintar Beranda">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 14c0-3 2-5 4.5-5 1.5 0 2.5.5 3 1.5.5-1 1.5-1.5 3-1.5C20 9 22 11 22 14c0 3.5-3 6-6 6-1.5 0-2.5-.5-3.5-1.5C11.5 19.5 10.5 20 9 20c-3 0-5-2.5-5-6z" fill="currentColor"/>
+            <path d="M11 9c-1-1.5-1-3.5 0-5 1 1.5 1 3.5 0 5zm5 0c1-1.5 1-3.5 0-5-1 1.5-1 3.5 0 5z" fill="#E49A50"/>
+          </svg>
+        </span>
+        <span class="brand-name">Ternak<span>Pintar</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#fitur" class="nav-link">Fitur</a>
+        <a href="#artikel" class="nav-link">Artikel</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="login.html" class="btn btn-outline">Masuk</a>
+        <a href="login.html" class="btn btn-primary">Masuk Dashboard</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-controls="mainNav" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="beranda">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-text reveal">
+            <span class="hero-eyebrow"><span class="dot"></span>Aplikasi Manajemen Ayam Broiler</span>
+            <h1>
+              Kandang Ayam Lebih <span class="accent">Teratur</span>,<br>
+              FCR Makin <span class="highlight">Baik</span>.
+            </h1>
+            <p class="hero-sub">
+              Catat ayam mati dan afkir, pakan harian, timbang ABW, dan panen per periode.
+              Deplesi, FCR, dan IP dihitung otomatis dari data yang Anda catat.
+            </p>
+            <div class="hero-cta">
+              <a href="login.html" class="btn btn-primary btn-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                Mulai Catat Periode
+              </a>
+              <a href="#fitur" class="btn btn-outline btn-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                Pelajari Fitur
+              </a>
+            </div>
+            <div class="hero-meta">
+              <div class="item">
+                <div class="num">8</div>
+                <div class="lbl">Fitur Peternakan Ayam</div>
+              </div>
+              <div class="item">
+                <div class="num">FCR</div>
+                <div class="lbl">dan IP Otomatis</div>
+              </div>
+              <div class="item">
+                <div class="num">100%</div>
+                <div class="lbl">Offline di Browser</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal d2">
+            <div class="hero-blob b1" aria-hidden="true"></div>
+            <div class="hero-blob b2" aria-hidden="true"></div>
+            <div class="hero-chip c1">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              Semua ternak sehat
+            </div>
+            <div class="hero-chip c2">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              Profit bulan ini naik
+            </div>
+            <div class="hero-mock">
+              <div class="mock-bar">
+                <span class="dot d1"></span>
+                <span class="dot d2"></span>
+                <span class="dot d3"></span>
+                <span class="mock-url">dashboard.ternakpintar.id</span>
+              </div>
+              <div class="mock-body">
+                <div class="mock-row">
+                  <div class="mock-card">
+                    <div class="lbl">Total Ternak</div>
+                    <div class="val">12</div>
+                    <div class="delta">+2 bulan ini</div>
+                  </div>
+                  <div class="mock-card">
+                    <div class="lbl">Sehat</div>
+                    <div class="val">10</div>
+                    <div class="delta">83%</div>
+                  </div>
+                  <div class="mock-card">
+                    <div class="lbl">Produksi</div>
+                    <div class="val">95</div>
+                    <div class="delta">butir/hari</div>
+                  </div>
+                  <div class="mock-card">
+                    <div class="lbl">Profit</div>
+                    <div class="val">+18%</div>
+                    <div class="delta">vs lalu</div>
+                  </div>
+                </div>
+                <div class="mock-chart" id="heroChartBars">
+                  <div class="bar" style="height: 40%"></div>
+                  <div class="bar" style="height: 65%"></div>
+                  <div class="bar" style="height: 50%"></div>
+                  <div class="bar" style="height: 80%"></div>
+                  <div class="bar" style="height: 70%"></div>
+                  <div class="bar" style="height: 95%"></div>
+                  <div class="bar" style="height: 78%"></div>
+                  <div class="bar" style="height: 88%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST STRIP ============ -->
+    <section class="trust-strip">
+      <div class="container trust-inner">
+        <p class="trust-label">Dibuat khusus untuk:</p>
+        <div class="trust-items">
+          <span class="item">Ayam Broiler</span>
+          <span class="item">Per Periode / DOC</span>
+          <span class="item">Skala UMKM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <span class="eyebrow">Tentang Kami</span>
+            <h2 class="section-title">Dari catatan manual menjadi manajemen digital yang rapi.</h2>
+            <p>
+              <strong>Ternak Pintar</strong> hadir sebagai solusi digital untuk para peternak
+              yang ingin beralih dari pencatatan manual menjadi pengelolaan peternakan
+              yang terstruktur dan terorganisir.
+            </p>
+            <p>
+              Kami percaya bahwa data yang rapi adalah fondasi dari keputusan
+              yang tepat. Anda dapat memantau populasi, deplesi, ABW, pakan,
+              panen, hingga FCR dan IP setiap periode dalam satu tampilan.
+            </p>
+            <ul class="about-list">
+              <li>
+                <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span>Antarmuka sederhana, mudah dipakai peternak dari berbagai latar belakang teknologi.</span>
+              </li>
+              <li>
+                <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span>Data tersimpan otomatis di browser, dapat diakses kapan saja tanpa internet.</span>
+              </li>
+              <li>
+                <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span>Visualisasi data membantu memahami kondisi peternakan dengan cepat.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="about-visual reveal d2" aria-hidden="true">
+            <div class="scene">
+              <div class="sun"></div>
+              <div class="hill"></div>
+              <div class="hill h2"></div>
+              <div class="animal" style="left: 14%;">🐂</div>
+              <div class="animal" style="left: 50%;">🐑</div>
+              <div class="animal" style="left: 75%; font-size: 1.8rem;">🐔</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="fitur" style="background: var(--color-surface-alt);">
+      <div class="container text-center">
+        <span class="eyebrow reveal">Fitur Utama</span>
+        <h2 class="section-title reveal d1">Semua yang dibutuhkan peternak modern.</h2>
+        <p class="section-subtitle reveal d2">
+          Enam modul terintegrasi yang mencakup seluruh siklus pengelolaan peternakan,
+          dari catatan data hingga laporan analitik.
+        </p>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-num">01</span>
+            <div class="feature-ico green">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Kelola Periode</h3>
+            <p>Buat periode baru lengkap dengan kode kandang, peternak, lokasi, tanggal chick-in, dan jumlah DOC.</p>
+          </article>
+
+          <article class="feature-card reveal d1">
+            <span class="feature-num">02</span>
+            <div class="feature-ico orange">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Catatan Harian & Timbang ABW</h3>
+            <p>Catat ayam mati, afkir, dan pakan tiap hari. Timbang ABW per umur sebagai dasar estimasi FCR.</p>
+          </article>
+
+          <article class="feature-card reveal d2">
+            <span class="feature-num">03</span>
+            <div class="feature-ico sage">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22s4-2 10-2 10 2 10 2"/><path d="M7 22V8a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v14"/><path d="M9 22V12h6"/></svg>
+            </div>
+            <h3>Terima Pakan & OVK</h3>
+            <p>Catat surat jalan pakan (sak dan MT) serta obat, vitamin, dan kimia. Sisa pakan terhitung otomatis.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-num">04</span>
+            <div class="feature-ico green">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Input Panen</h3>
+            <p>Catat panen per tanggal: nomor BTPA, pembeli (RPA), jumlah ekor dan kg, lengkap dengan rata-rata bobot.</p>
+          </article>
+
+          <article class="feature-card reveal d1">
+            <span class="feature-num">05</span>
+            <div class="feature-ico orange">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Rekap Mingguan</h3>
+            <p>Tabel mati, afkir, dan pakan per minggu, plus grafik deplesi harian, pakan per hari, dan pertumbuhan ABW.</p>
+          </article>
+
+          <article class="feature-card reveal d2">
+            <span class="feature-num">06</span>
+            <div class="feature-ico sage">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Hasil & Estimasi</h3>
+            <p>Lihat FCR dan IP, termasuk estimasi jika sisa ayam dipanen sekarang, serta hasil akhir setelah panen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS ============ -->
+    <section class="section benefits-section" id="manfaat">
+      <div class="container text-center">
+        <span class="eyebrow reveal">Manfaat</span>
+        <h2 class="section-title reveal d1">Mengapa peternak memilih Ternak Pintar.</h2>
+        <p class="section-subtitle reveal d2">Lima manfaat utama yang dirasakan setelah beralih ke pengelolaan digital.</p>
+
+        <div class="benefits-grid">
+          <div class="benefit-card reveal">
+            <div class="benefit-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div>
+            <h4>Data Ternak Rapi</h4>
+            <p>Tidak ada lagi catatan di buku hilang atau kertas tercecer.</p>
+          </div>
+          <div class="benefit-card reveal d1">
+            <div class="benefit-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <h4>Pemantauan Mudah</h4>
+            <p>Deplesi dan populasi ayam terlihat dalam satu layar.</p>
+          </div>
+          <div class="benefit-card reveal d2">
+            <div class="benefit-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22s4-2 10-2 10 2 10 2"/><path d="M7 22V8"/></svg></div>
+            <h4>Pakan Terkelola</h4>
+            <p>Pakan diterima, terpakai, dan sisa selalu terkontrol.</p>
+          </div>
+          <div class="benefit-card reveal d3">
+            <div class="benefit-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <h4>Keuangan Akurat</h4>
+            <p>FCR dan IP terhitung otomatis tanpa hitung manual.</p>
+          </div>
+          <div class="benefit-card reveal d4">
+            <div class="benefit-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h4>Akses Cepat</h4>
+            <p>Informasi peternakan tersedia kapan saja lewat browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ARTICLES ============ -->
+    <section class="section" id="artikel">
+      <div class="container">
+        <div class="flex-between" style="margin-bottom: var(--space-3); flex-wrap: wrap; gap: var(--space-3);">
+          <div class="reveal">
+            <span class="eyebrow">Artikel Terbaru</span>
+            <h2 class="section-title" style="margin-top: var(--space-2);">Informasi terkini seputar peternakan.</h2>
+          </div>
+          <a href="#artikel" class="btn btn-outline reveal d1" id="seeAllArticles">Lihat Semua</a>
+        </div>
+        <div class="articles-grid" id="articlesGrid">
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials-section" id="testimoni">
+      <div class="container">
+        <div class="testimonials-head">
+          <div class="reveal">
+            <span class="eyebrow">Testimoni</span>
+            <h2 class="section-title" style="margin-top: var(--space-2);">Cerita peternak pengguna Ternak Pintar.</h2>
+          </div>
+          <span class="demo-note reveal d1">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Konten demonstrasi — bukan ulasan pelanggan nyata
+          </span>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Sejak pakai Ternak Pintar, catatan harian kandang lebih rapi dan saya bisa langsung lihat deplesi tiap periode."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SW</div>
+              <div class="info">
+                <div class="name">Sutrisno Wibowo</div>
+                <div class="role">Peternak Ayam Broiler, Boyolali</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal d1">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Timbang ABW rutin dan lihat estimasi FCR membantu saya tahu kapan perlu evaluasi pakan."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RH</div>
+              <div class="info">
+                <div class="name">Rina Hartati</div>
+                <div class="role">Peternak Ayam Broiler, Magelang</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal d2">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Setelah panen, hasil akhir FCR dan IP langsung muncul. Saya jadi tahu periode mana yang paling efisien."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">MS</div>
+              <div class="info">
+                <div class="name">Maman Suherman</div>
+                <div class="role">Peternak Ayam Broiler, Garut</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Siap mencatat periode ayam Anda secara digital?</h2>
+          <p>Mulai sekarang. Data tersimpan otomatis di browser Anda, tanpa perlu instalasi.</p>
+          <div class="hero-cta">
+            <a href="login.html" class="btn btn-accent btn-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              Masuk Dashboard
+            </a>
+            <a href="#fitur" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,0.3);">Lihat Fitur</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="landing.html" class="brand">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 14c0-3 2-5 4.5-5 1.5 0 2.5.5 3 1.5.5-1 1.5-1.5 3-1.5C20 9 22 11 22 14c0 3.5-3 6-6 6-1.5 0-2.5-.5-3.5-1.5C11.5 19.5 10.5 20 9 20c-3 0-5-2.5-5-6z" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="brand-name">Ternak<span style="color: var(--color-accent);">Pintar</span></span>
+          </a>
+          <p class="footer-desc">Platform digital manajemen peternakan untuk peternak Indonesia. Kelola ternak, kesehatan, pakan, produksi, dan keuangan dalam satu tempat.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#fitur">Fitur</a></li>
+            <li><a href="#artikel">Artikel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dashboard</h4>
+          <ul>
+            <li><a href="login.html">Masuk</a></li>
+            <li><a href="login.html">Daftar (Demo)</a></li>
+            <li><a href="#fitur">Fitur Dashboard</a></li>
+            <li><a href="#manfaat">Manfaat</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Kontak</h4>
+          <div class="item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Jl. Raya Peternakan No. 12,<br>Bandung, Jawa Barat — Indonesia</span>
+          </div>
+          <div class="item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+62 812-3456-7890</span>
+          </div>
+          <div class="item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>halo@ternakpintar.id</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ternak Pintar. Dibuat untuk peternak Indonesia.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Article modal ============ -->
+  <div class="modal-overlay" id="articleModal" aria-hidden="true">
+    <div class="modal modal-lg" role="dialog" aria-labelledby="articleModalTitle">
+      <div class="modal-head">
+        <h3 id="articleModalTitle">Artikel</h3>
+        <button class="modal-close" id="articleModalClose" aria-label="Tutup">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="articleModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast container -->
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <!-- Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
